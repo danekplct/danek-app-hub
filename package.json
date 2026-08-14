@@ -1,0 +1,19 @@
+{
+  "name": "danek-app-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test",
+    "build": "tsc --noEmit && node --test",
+    "check": "tsc --noEmit && node --test && CI=true WRANGLER_SEND_METRICS=false wrangler deploy --dry-run --outdir .wrangler/dry-run",
+    "deploy": "tsc --noEmit && node --test && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260813.1",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.123.0"
+  }
+}
