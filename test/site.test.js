@@ -17,6 +17,13 @@ test("strona ma podstawową semantykę i język polski", () => {
   assert.match(indexHtml, /aria-label="Motyw kolorystyczny"/);
 });
 
+test("strona ma uproszczony nagłówek i licznik aktywnych aplikacji", () => {
+  assert.match(indexHtml, /<h1>App hub<\/h1>/);
+  assert.match(indexHtml, /2 aktywne aplikacje/);
+  assert.doesNotMatch(indexHtml, /Wybierz, czego potrzebujesz/);
+  assert.doesNotMatch(indexHtml, /<footer[\s>]/);
+});
+
 test("skrypty i style są zewnętrzne dla ścisłego CSP", () => {
   assert.doesNotMatch(indexHtml, /<style[\s>]/);
   assert.doesNotMatch(indexHtml, /<script(?![^>]+src=)[^>]*>/);
