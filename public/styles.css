@@ -245,7 +245,7 @@ svg {
 
 .app-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   padding: 20px;
 }
@@ -346,6 +346,12 @@ svg {
 
 .app-card-release .card-action {
   color: var(--success);
+}
+
+@media (max-width: 900px) {
+  .app-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .card-action svg {

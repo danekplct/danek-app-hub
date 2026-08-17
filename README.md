@@ -4,6 +4,7 @@ Strona startowa prowadząca do aplikacji:
 
 - [Base64 PDF Decoder](https://base64-pdf-decoder.danekplct.workers.dev)
 - [My Release Tracker](https://my-release-tracker.danekplct.workers.dev)
+- [My Budget](https://my-budget.danekplct.workers.dev)
 
 Interfejs jest zgodny ze style guide My Release Tracker: korzysta z tych samych tokenów, jasnego i ciemnego motywu, semantycznych kart oraz dostępnych kontrolek. Projekt nie używa frameworka UI ani zależności uruchomieniowych.
 
